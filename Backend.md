@@ -1,6 +1,6 @@
 # Backend
 
-## 도메인 모델링 및 ERD 설계
+## 도메인 모델링 및 DB 스키마 설계
 
 [Link](https://drive.google.com/file/d/17dY7qJBNoCj21WrRsKMWVkmGTXuyGdJM/view?usp=sharing)
 
