@@ -1,3 +1,7 @@
+# 기획서, 디자인
+
+[Figma 링크(기획서와 디자인은 프로젝트 진행에 따라 변경될 수 있음)](https://www.figma.com/file/gQJB7CsB38FuJV2NIfd5vd/%EC%95%84%EB%AC%B4%EB%8B%A8%EC%96%B4%EC%9E%A5%2C-%EC%8F%98%EB%83%90%26%EB%82%98%EB%8B%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-_-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=5%3A41)
+
 # 협업전략
 
 ## 작업 순서
